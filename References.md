@@ -6,7 +6,11 @@
 * Deep Dream ipython: [link](https://github.com/google/deepdream/blob/master/dream.ipynb)
 * DBN tutorial: [link](http://deeplearning.net/tutorial/DBN.html)
 * RNN music example: [link](http://deeplearning.net/tutorial/rnnrbm.html)
+
+### Data sets
+
 * Music samples (in midi and as pickle files): [link](http://www-etud.iro.umontreal.ca/~boulanni/icml2012)
+* Music21 Corpus: [link](http://web.mit.edu/music21/doc/about/referenceCorpus.html#referencecorpus)
 
 ### Papers
 

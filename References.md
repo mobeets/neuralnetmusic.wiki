@@ -14,5 +14,5 @@
 
 ### Papers
 
-* [Adversarial Autoencoders](http://gitxiv.com/posts/eFw3ArCyvhaFJ6bzb/adversarial-autoencoders)
+* ["Adversarial Autoencoders"](http://gitxiv.com/posts/eFw3ArCyvhaFJ6bzb/adversarial-autoencoders)
 * ["Learning Deep Generative Models"](http://www.cs.toronto.edu/~rsalakhu/papers/annrev.pdf)

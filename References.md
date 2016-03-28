@@ -11,6 +11,7 @@
 
 * Music samples (in midi and as pickle files): [link](http://www-etud.iro.umontreal.ca/~boulanni/icml2012)
 * Music21 Corpus: [link](http://web.mit.edu/music21/doc/about/referenceCorpus.html#referencecorpus)
+* Tons (~1GB) of MIDI files: [link](https://www.reddit.com/r/WeAreTheMusicMakers/comments/3ajwe4/the_largest_midi_collection_on_the_internet/)
 
 ### Papers
 

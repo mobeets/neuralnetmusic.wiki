@@ -6,6 +6,8 @@
 * Deep Dream ipython: [link](https://github.com/google/deepdream/blob/master/dream.ipynb)
 * DBN tutorial: [link](http://deeplearning.net/tutorial/DBN.html)
 * RNN music example: [link](http://deeplearning.net/tutorial/rnnrbm.html)
+* MIDI reference: [link](http://www.philrees.co.uk/articles/midimode.htm)
+* MIDI instrument (patch) codes: [link](http://www.pjb.com.au/muscript/gm.html)
 
 ### Data sets
 
